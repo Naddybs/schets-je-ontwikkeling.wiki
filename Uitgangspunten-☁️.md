@@ -23,3 +23,6 @@ de sfeer op school is gezellig en comfortabel, wat motiverend is om naar school 
 
 </details>
 
+<details><summary>Valkuilen</summary></details>
+* 
+
