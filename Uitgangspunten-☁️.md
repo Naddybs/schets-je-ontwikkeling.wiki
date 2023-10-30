@@ -6,9 +6,9 @@ Ik begon met het reflecteren over wat goed ging in mijn ontwikkeling waar ik teg
 
 <details><summary>Wat ging er goed</summary>
 * Ik kan mijn creativiteit uiten: ik heb ontdekt dat ik mijn creativiteit kan uiten in mijn studie en opdrachten, wat mij motiveert.
-* Toekomstperspectief: ik zie op lange termijn een toekomst in mijn studierichting, wat mijn motivatie en doorzettingsvermogen versterkt.
-* Verbetering in schetsen en wiki: Dit heeft ervoor gezorgd dat mijn opdrachten overzichtelijker waren.
-* Leuke studieomgeving: de sfeer op school is gezellig en comfortabel, wat motiverend is om naar school te gaan.
-* uitdagende studie: Doordat deze studie een uitdaging is en we in het diepe worden gegooid heb ik het gevoel dat het heeft geleid tot betere resultaten en persoonlijke groei
+Toekomstperspectief: ik zie op lange termijn een toekomst in mijn studierichting, wat mijn motivatie en doorzettingsvermogen versterkt.
+Verbetering in schetsen en wiki: Dit heeft ervoor gezorgd dat mijn opdrachten overzichtelijker waren.
+Leuke studieomgeving: de sfeer op school is gezellig en comfortabel, wat motiverend is om naar school te gaan.
+uitdagende studie: Doordat deze studie een uitdaging is en we in het diepe worden gegooid heb ik het gevoel dat het heeft geleid tot betere resultaten en persoonlijke groei
 
 </details>
