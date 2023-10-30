@@ -5,6 +5,7 @@ Ik begon met het reflecteren over wat goed ging in mijn ontwikkeling waar ik teg
 <img width="907" alt="Schermafbeelding 2023-10-30 om 18 00 29" src="https://github.com/Naddybs/schets-je-ontwikkeling/assets/144009698/fbaa6a5d-db58-4f31-90d3-22c3f7e6678f">
 
 <details><summary>Wat ging er goed</summary>
+
 * Ik kan mijn creativiteit uiten: 
 ik heb ontdekt dat ik mijn creativiteit kan uiten in mijn studie en opdrachten, wat mij motiveert.
 
@@ -21,3 +22,4 @@ de sfeer op school is gezellig en comfortabel, wat motiverend is om naar school 
  Doordat deze studie een uitdaging is en we in het diepe worden gegooid heb ik het gevoel dat het heeft geleid tot betere resultaten en persoonlijke groei
 
 </details>
+
