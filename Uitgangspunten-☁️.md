@@ -4,7 +4,7 @@ Ik begon met het reflecteren over wat goed ging in mijn ontwikkeling waar ik teg
 
 <img width="907" alt="Schermafbeelding 2023-10-30 om 18 00 29" src="https://github.com/Naddybs/schets-je-ontwikkeling/assets/144009698/fbaa6a5d-db58-4f31-90d3-22c3f7e6678f">
 
-<details><summary>Wat ging er goed</summary>
+### <details><summary>Wat ging er goed</summary>
 
 * Ik kan mijn creativiteit uiten: 
 ik heb ontdekt dat ik mijn creativiteit kan uiten in mijn studie en opdrachten, wat mij motiveert.
@@ -23,7 +23,7 @@ de sfeer op school is gezellig en comfortabel, wat motiverend is om naar school 
 
 </details>
 
-<details><summary>Valkuilen</summary>
+### <details><summary>Valkuilen</summary>
 * overweldigend: soms ervaar ik de hoeveelheid studiemateriaal en taken als overweldigend, wat stress veroorzaakt.
 
 * Uitstelgedrag: Ik merk dat ik soms taken uitstel, wat mijn productiviteit kan belemmeren en weer tot tijdsdruk leidt.
@@ -38,7 +38,7 @@ de sfeer op school is gezellig en comfortabel, wat motiverend is om naar school 
 
 * Soms demotiverend: Er zijn momenten waarop ik me gedeomtiveerd voel, wat mijn progressie belemmert.</details>
 
-<details><summary>Progressie</summary>
+### <details><summary>Progressie</summary>
 * Documenteren gaat beter: Ik heb geleerd om mijn werk beter te documenteren waardoor ik gestructureerder te werk kan gaan. Op het begin begreep ik niet wat de bedoeling was en had ik hier veel moeite mee.
 
 * Studie overzichtelijker: Ik heb een beter beeld van hoe we hier te werk moeten gaan en wat de verwachtingen zijn.
@@ -49,7 +49,7 @@ de sfeer op school is gezellig en comfortabel, wat motiverend is om naar school 
 
 * Algemene productiviteit: In het algemeen ben ik productiever geworden in mijn werk en studie, hier moet ik soms nog aan wennen.</details>
 
-<details><summary>Wat kan beter?</summary>
+### <details><summary>Wat kan beter?</summary>
 
 * Basiskennis opdoen: Ik wil werken aan het verbeteren an mijn basiskennis om ingewikkeldere dingen beter te begrijpen. Ik heb moeite om de tijd hier voor te vinden met alle opdrachten die we krijgen.
 
