@@ -9,7 +9,7 @@ In de praatplaten heb ik zorgvuldig nagedacht over de visuele elementen om een v
 _De kleurenpalet die ik heb gebruikt voor mijn praatplaat_
 
 * **Typografie:** Schreeuwende tekst wordt dik en beweeglijk weergegeven om de intensiteit te benadrukken
-<img width="444" alt="Schermafbeelding 2023-10-31 om 19 53 22" src="https://github.com/Naddybs/schets-je-ontwikkeling/assets/144009698/e9643dd3-c838-41fa-8f68-c9a9d2ac7aeb">
+<img width="300" alt="Schermafbeelding 2023-10-31 om 19 53 22" src="https://github.com/Naddybs/schets-je-ontwikkeling/assets/144009698/e9643dd3-c838-41fa-8f68-c9a9d2ac7aeb">
 
 
 * **Visuele hiërarchie:** 
@@ -17,7 +17,7 @@ _De kleurenpalet die ik heb gebruikt voor mijn praatplaat_
 - Bepaalde elementen worden met schaduwen versterkt en creëert diepte.
 - emoties worden overdreven en expressief weergegeven
 
-<img width="444" alt="Schermafbeelding 2023-10-31 om 19 53 57" src="https://github.com/Naddybs/schets-je-ontwikkeling/assets/144009698/5bf178fd-53e4-40d1-8386-ff7d70c7ea1e">
+<img width="300" alt="Schermafbeelding 2023-10-31 om 19 53 57" src="https://github.com/Naddybs/schets-je-ontwikkeling/assets/144009698/5bf178fd-53e4-40d1-8386-ff7d70c7ea1e">
 
 <img width="400" alt="Schermafbeelding 2023-10-31 om 19 52 23" src="https://github.com/Naddybs/schets-je-ontwikkeling/assets/144009698/e83ae1ab-6328-40af-b748-eadf469a6f10">
 
