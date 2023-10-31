@@ -16,7 +16,7 @@ Ik kreeg de opdracht om mijn ontwikkeling op school, werk en privéleven te visu
 - Positieve aspecten: opbouwende groei in kennis met hulpmiddelen.
 - Negatieve aspecten: overweldigende lading, bij het beginnen met een nieuwe studie.
 
-3. **Definitieve praatplaat: Fear of the unknown**
+##  **Definitieve praatplaat: Fear of the unknown**
 
 <img width="567" alt="Schermafbeelding 2023-10-31 om 21 48 24" src="https://github.com/Naddybs/schets-je-ontwikkeling/assets/144009698/260ca3ba-e058-4a1e-94dd-5c576ed0337a">
 
