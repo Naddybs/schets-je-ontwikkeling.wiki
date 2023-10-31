@@ -3,12 +3,19 @@ Ik kreeg de opdracht om mijn ontwikkeling op school, werk en privéleven te visu
 
 ### Ideeën voor de Praatplaat
 1. **Idee 1: De storm**
+- regenwolken (zware lading door nieuwe informatie/studie)
+- Donder (onbekende codeer talen, complexiteit symboliseren)
+- clown (ik :)(gevoel van desoriëntatie)
+- Kleine paraplu (bescherming door het inzetten van hulpmiddelen, youtube+w3s)
    
 <img width="449" alt="Schermafbeelding 2023-10-31 om 21 47 34" src="https://github.com/Naddybs/schets-je-ontwikkeling/assets/144009698/fa582d3d-d804-4483-bd2a-19fc7ebffc98">
 
    
 2. **Idee 2: Het vallen door ijs**
--vallen door ijs(in het diepe gegooid worden), terecht komen in een onbekende werkomgeving(het water), bedreigd voelen(html css haaien), reddingsvest(hulpmiddelen)
+- vallen door ijs (in het diepe gegooid worden),
+- terecht komen in een onbekende werkomgeving(het water), 
+- bedreigd voelen onbekende codeer talen (html css haaien), 
+- reddingsvest(hulpmiddelen als youtube en w3s)
 
 <img width="319" alt="Schermafbeelding 2023-10-31 om 21 47 58" src="https://github.com/Naddybs/schets-je-ontwikkeling/assets/144009698/ad2be0bd-01d8-4efb-9f9a-e364c76087c4">
 
