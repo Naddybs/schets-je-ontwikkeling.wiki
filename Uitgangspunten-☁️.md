@@ -4,6 +4,14 @@ Ik begon met het reflecteren over wat goed ging in mijn ontwikkeling waar ik teg
 
 <img width="907" alt="Schermafbeelding 2023-10-30 om 18 00 29" src="https://github.com/Naddybs/schets-je-ontwikkeling/assets/144009698/fbaa6a5d-db58-4f31-90d3-22c3f7e6678f">
 
+### structureren
+
+<img width="469" alt="Schermafbeelding 2023-10-31 om 18 59 17" src="https://github.com/Naddybs/schets-je-ontwikkeling/assets/144009698/7d8fde5c-c7d9-4127-8a63-463ca2ffb4e1">
+
+
+
+
+
 ### <details><summary>Wat ging er goed</summary>
 
 * Ik kan mijn creativiteit uiten: 
