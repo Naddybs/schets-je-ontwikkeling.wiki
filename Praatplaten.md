@@ -19,9 +19,8 @@ Ik kreeg de opdracht om mijn ontwikkeling op school, werk en privéleven te visu
 
 <img width="319" alt="Schermafbeelding 2023-10-31 om 21 47 58" src="https://github.com/Naddybs/schets-je-ontwikkeling/assets/144009698/ad2be0bd-01d8-4efb-9f9a-e364c76087c4">
 
-
-- Positieve aspecten: opbouwende groei in kennis met hulpmiddelen.
-- Negatieve aspecten: overweldigende lading, bij het beginnen met een nieuwe studie.
+_- Positieve aspecten: opbouwende groei in kennis met hulpmiddelen._
+_- Negatieve aspecten: overweldigende lading, bij het beginnen met een nieuwe studie._
 
 ##  **Definitieve praatplaat: Fear of the unknown**
 
@@ -66,5 +65,3 @@ _Dit was een manier om mijn codeer proces uit te drukken en te laten zien hoe ik
 
 
 
-
-### Uitwerking van de Metafoor
