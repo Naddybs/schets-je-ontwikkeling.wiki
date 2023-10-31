@@ -36,9 +36,9 @@ de sfeer op school is gezellig en comfortabel, wat motiverend is om naar school 
 
 * Zelfstandigheid: De studie vergt veel zlfstandigheid wat ik niet gewend was op de middelbareschool
 
-* Soms demotiverend: Er zijn momenten waarop ik me gedeomtiveerd voel, wat mijn progressie belemmert.
+* Soms demotiverend: Er zijn momenten waarop ik me gedeomtiveerd voel, wat mijn progressie belemmert.</details>
 
-<details><summary>Progressie</summary></details>
+<details><summary>Progressie</summary>
 * Documenteren gaat beter: Ik heb geleerd om mijn werk beter te documenteren waardoor ik gestructureerder te werk kan gaan. Op het begin begreep ik niet wat de bedoeling was en had ik hier veel moeite mee.
 
 * Studie overzichtelijker: Ik heb een beter beeld van hoe we hier te werk moeten gaan en wat de verwachtingen zijn.
@@ -47,9 +47,9 @@ de sfeer op school is gezellig en comfortabel, wat motiverend is om naar school 
 
 * Coderen gaat beter: Mijn codeer vaardigheden worden langzamerhand beter, ik begrijp nu ook meer.
 
-* Algemene productiviteit: In het algemeen ben ik productiever geworden in mijn werk en studie, hier moet ik soms nog aan wennen.
+* Algemene productiviteit: In het algemeen ben ik productiever geworden in mijn werk en studie, hier moet ik soms nog aan wennen.</details>
 
-<details><summary>Wat kan beter?</summary></details>
+<details><summary>Wat kan beter?</summary>
 
 * Basiskennis opdoen: Ik wil werken aan het verbeteren an mijn basiskennis om ingewikkeldere dingen beter te begrijpen. Ik heb moeite om de tijd hier voor te vinden met alle opdrachten die we krijgen.
 
@@ -60,8 +60,6 @@ de sfeer op school is gezellig en comfortabel, wat motiverend is om naar school 
 * Grid en flex begrijpen: Ik wil me verdiepen in het gebruiken van grid en flex-box aangezien dit handig is voor de structur van een website.
 
 * Werken aan slaapritme: Werken aan een consistent slaapritme, zodat ik overdag beter kan functioneren.
-
-
 
 </details>
 
