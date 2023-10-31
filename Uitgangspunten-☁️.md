@@ -6,8 +6,8 @@ Ik begon met het reflecteren over wat goed ging in mijn ontwikkeling waar ik teg
 
 ### structureren
 
-<img width="469" alt="Schermafbeelding 2023-10-31 om 18 59 17" src="https://github.com/Naddybs/schets-je-ontwikkeling/assets/144009698/7d8fde5c-c7d9-4127-8a63-463ca2ffb4e1">
 
+<img width="500" alt="Schermafbeelding 2023-10-31 om 18 59 17" src="https://github.com/Naddybs/schets-je-ontwikkeling/assets/144009698/092a2550-0f1b-418f-9a0a-3c9ed92b0b5b">
 
 
 
