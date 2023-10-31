@@ -44,7 +44,8 @@ de sfeer op school is gezellig en comfortabel, wat motiverend is om naar school 
 
 * Zelfstandigheid: De studie vergt veel zlfstandigheid wat ik niet gewend was op de middelbareschool
 
-* Soms demotiverend: Er zijn momenten waarop ik me gedeomtiveerd voel, wat mijn progressie belemmert.</details>
+* Soms demotiverend: Er zijn momenten waarop ik me gedeomtiveerd voel, wat mijn progressie belemmert.
+</details>
 
 ### <details><summary>Progressie</summary>
 * Documenteren gaat beter: Ik heb geleerd om mijn werk beter te documenteren waardoor ik gestructureerder te werk kan gaan. Op het begin begreep ik niet wat de bedoeling was en had ik hier veel moeite mee.
@@ -55,7 +56,8 @@ de sfeer op school is gezellig en comfortabel, wat motiverend is om naar school 
 
 * Coderen gaat beter: Mijn codeer vaardigheden worden langzamerhand beter, ik begrijp nu ook meer.
 
-* Algemene productiviteit: In het algemeen ben ik productiever geworden in mijn werk en studie, hier moet ik soms nog aan wennen.</details>
+* Algemene productiviteit: In het algemeen ben ik productiever geworden in mijn werk en studie, hier moet ik soms nog aan wennen.
+</details>
 
 ### <details><summary>Wat kan beter?</summary>
 
