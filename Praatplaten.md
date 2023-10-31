@@ -24,7 +24,7 @@ Ik kreeg de opdracht om mijn ontwikkeling op school, werk en privéleven te visu
 
 De titel staat voor de angst dingen die je niet kent of begrijpt, zoals wat er achter gesloten deuren kan zijn. Het idee van jezelf in het diepe te gooien door die deuren te openen, betekend dat je bereid bent het onbekende te verkennen ondanks de angst. Deze deuren kunnen ook nieuwe mogelijkheden vertegenwoordigen, waarbij een deur een kans is om iets nieuws te leren. Het is een soort proces waarbij je je angsten overwint en nieuwe kansen aangrijpt.
 
-<img width="666" alt="Schermafbeelding 2023-11-01 om 00 12 32" src="https://github.com/Naddybs/schets-je-ontwikkeling/assets/144009698/3e9e93da-9d01-4833-89f2-16f4213bc430">
+<img width="444" alt="Schermafbeelding 2023-11-01 om 00 12 32" src="https://github.com/Naddybs/schets-je-ontwikkeling/assets/144009698/3e9e93da-9d01-4833-89f2-16f4213bc430">
 
 
 
